@@ -1,4 +1,6 @@
-# Velkommen til HouseHoldManagers WIKI side!
+# HouseHoldManagers WIKI
+
+## Velkommen til HouseHoldManagers WIKI side!
 
 Utviklere: Hallvard Sælthun, Toni Vusic, Kimia Abtahi, Truls Mathias Torgersen, Charlotte Grøder, Nora Ringdal, Brage Halse Snarud, Karol Debik.
 
