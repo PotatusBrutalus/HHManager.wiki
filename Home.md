@@ -5,7 +5,7 @@ Utviklere: Hallvard Sælthun, Toni Vusic, Kimia Abtahi, Truls Mathias Torgersen,
 
 Her vil all dokumentasjonen for HHManager bli lagt ut.  
 
-* Krav
+* [Krav](https://github.com/PotatusBrutalus/HHManager/wiki/Krav/)
 * Brukertester/modeller 
 * System
 
