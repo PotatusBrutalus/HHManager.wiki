@@ -1,4 +1,3 @@
-# HouseHoldManagers WIKI
 
 ## Velkommen til HouseHoldManagers WIKI side!
 
