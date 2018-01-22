@@ -3,10 +3,8 @@
 
 Utviklere: Hallvard Sælthun, Toni Vučić, Kimia Abtahi, Truls Mathias Torgersen, Charlotte Grøder, Nora Ringdal, Brage Halse Snarud, Karol Debik.
 
-Her vil all dokumentasjonen for HHManager bli lagt ut.  
+All dokumentasjonen ligger på en GitLab WIKI, trykk linken under.
 
-* [Krav](https://github.com/PotatusBrutalus/HHManager/wiki/Krav/)
-* [Brukertester](https://github.com/PotatusBrutalus/HHManager/wiki/Brukertester/) 
-* [System](https://github.com/PotatusBrutalus/HHManager/wiki/System/)
+* [WIKI](https://gitlab.stud.iie.ntnu.no/kimiaa/HHManager/wikis/home)
 
 
