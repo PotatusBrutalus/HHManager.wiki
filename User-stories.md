@@ -1,4 +1,0 @@
-# User stories oversikt 
-
-* User story 1
-* User story 2
